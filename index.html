@@ -1,1 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoQuiz - Sustentabilidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div id="start-screen" class="screen">
+            <h1>🌱 EcoQuiz</h1>
+            <p>Teste seus conhecimentos sobre sustentabilidade e descubra o impacto das suas escolhas no planeta!</p>
+            <button id="start-btn">Iniciar Quiz</button>
+        </div>
 
+        <div id="quiz-screen" class="screen hide">
+            <div class="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+            <div class="quiz-header">
+                <span id="question-number">Pergunta 1 de 5</span>
+            </div>
+            <h2 id="question-text">Texto da Pergunta aqui?</h2>
+            <div id="answer-buttons" class="btn-grid">
+                </div>
+            <div id="feedback-container" class="hide">
+                <p id="feedback-text"></p>
+                <button id="next-btn">Próxima Pergunta</button>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen hide">
+            <h2>Quiz Concluído!</h2>
+            <div class="score-container">
+                <p>Você acertou <span id="correct-answers">0</span> de <span id="total-questions">0</span>!</p>
+                <h3 id="result-message">Mensagem de feedback final</h3>
+            </div>
+            <button id="restart-btn">Recomeçar Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
