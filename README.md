@@ -1,0 +1,1 @@
+Projeto foi feito emm html, css, e js durante as aulas de matematica 2. Para a competição do Agrinho 2026 com tema agroforte: Equilibrio entre sustentabilidade e produção.
